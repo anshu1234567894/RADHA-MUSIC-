@@ -8,7 +8,7 @@ hachoir
 heroku3
 lyricsgenius
 motor==3.3.2
-pymongo>=4.6,<4.10
+pymongo==4.6.1
 pillow==9.5.0
 psutil
 py-tgcalls==0.8.6
